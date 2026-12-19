@@ -1,6 +1,6 @@
 # Hot Buttered Rum
 
-This is based on the hot buttered rum recipe from this [How to Drink Video](https://youtu.be/cCbEwyntSCM?t=393). Yes, you will have to watch a weird Wilford Brimley/Walker Texas Ranger clip, deal with it. Theres a two step process to first make the brown butter rum and then the drink.
+This is based on the hot buttered rum recipe from this [How to Drink Video](https://youtu.be/cCbEwyntSCM?t=393). Yes, you will have to watch a weird Wilford Brimley/Walker Texas Ranger clip, deal with it. This is a two step process to first make the brown butter rum and then the drink.
 
 ## Brown Butter Rum
 
